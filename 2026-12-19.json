@@ -40,6 +40,13 @@
       "signup_no": "OSCAR-C732CB",
       "signed_at": "2026-11-30T10:28:26+08:00",
       "cancelled": false
+    },
+    {
+      "name": "彭震宇",
+      "dinner": "no",
+      "signup_no": "OSCAR-BA3BFD",
+      "signed_at": "2026-11-30T15:53:00+08:00",
+      "cancelled": false
     }
   ]
 }
