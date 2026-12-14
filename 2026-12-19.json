@@ -69,6 +69,13 @@
       "signup_no": "OSCAR-3C062F",
       "signed_at": "2026-12-09T10:34:06+08:00",
       "cancelled": false
+    },
+    {
+      "name": "苏晓",
+      "dinner": "yes",
+      "signup_no": "OSCAR-7C7FA8",
+      "signed_at": "2026-12-14T16:02:24+08:00",
+      "cancelled": false
     }
   ]
 }
