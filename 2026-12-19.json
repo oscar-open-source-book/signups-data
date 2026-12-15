@@ -76,6 +76,13 @@
       "signup_no": "OSCAR-7C7FA8",
       "signed_at": "2026-12-14T16:02:24+08:00",
       "cancelled": false
+    },
+    {
+      "name": "徐子涵",
+      "dinner": "yes",
+      "signup_no": "OSCAR-A77320",
+      "signed_at": "2026-12-15T19:25:14+08:00",
+      "cancelled": false
     }
   ]
 }
