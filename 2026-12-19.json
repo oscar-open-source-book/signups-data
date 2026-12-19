@@ -83,6 +83,13 @@
       "signup_no": "OSCAR-A77320",
       "signed_at": "2026-12-15T19:25:14+08:00",
       "cancelled": false
+    },
+    {
+      "name": "甘莅豪",
+      "dinner": "yes",
+      "signup_no": "OSCAR-936195",
+      "signed_at": "2026-12-19T08:51:52+08:00",
+      "cancelled": false
     }
   ]
 }
