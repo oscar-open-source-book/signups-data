@@ -2,5 +2,13 @@
   "event": "2027-01-09",
   "deadline": "2027-01-09T14:00:00+08:00",
   "updated": null,
-  "signups": []
+  "signups": [
+    {
+      "name": "朱其罡",
+      "dinner": "yes",
+      "signup_no": "OSCAR-6601A5",
+      "signed_at": "2026-12-20T11:15:59+08:00",
+      "cancelled": false
+    }
+  ]
 }
