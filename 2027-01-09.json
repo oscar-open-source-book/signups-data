@@ -9,6 +9,13 @@
       "signup_no": "OSCAR-6601A5",
       "signed_at": "2026-12-20T11:15:59+08:00",
       "cancelled": false
+    },
+    {
+      "name": "振华",
+      "dinner": "yes",
+      "signup_no": "OSCAR-AD63E6",
+      "signed_at": "2026-12-29T08:32:56+08:00",
+      "cancelled": false
     }
   ]
 }
