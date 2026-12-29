@@ -31,6 +31,14 @@
       "signup_no": "OSCAR-815E84",
       "signed_at": "2026-12-29T08:55:13+08:00",
       "cancelled": false
+    },
+    {
+      "name": "范小青",
+      "dinner": "yes",
+      "reason": "想听，听大家新的思考。",
+      "signup_no": "OSCAR-9CAA0C",
+      "signed_at": "2026-12-29T14:52:10+08:00",
+      "cancelled": false
     }
   ]
 }
