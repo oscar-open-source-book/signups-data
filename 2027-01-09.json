@@ -24,6 +24,13 @@
       "signup_no": "OSCAR-7028F3",
       "signed_at": "2026-12-29T08:48:00+08:00",
       "cancelled": false
+    },
+    {
+      "name": "郭雪",
+      "dinner": "no",
+      "signup_no": "OSCAR-815E84",
+      "signed_at": "2026-12-29T08:55:13+08:00",
+      "cancelled": false
     }
   ]
 }
