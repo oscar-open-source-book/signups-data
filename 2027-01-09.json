@@ -60,6 +60,13 @@
       "signup_no": "OSCAR-701438",
       "signed_at": "2026-12-29T21:31:39+08:00",
       "cancelled": false
+    },
+    {
+      "name": "王玉鹏",
+      "dinner": "yes",
+      "signup_no": "OSCAR-03CCCB",
+      "signed_at": "2027-01-01T11:12:33+08:00",
+      "cancelled": false
     }
   ]
 }
